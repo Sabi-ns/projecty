@@ -1,0 +1,70 @@
+.block {
+    background-color: rgb(184, 116, 184);
+    text-decoration: double;
+    padding: 12px;
+}
+.block1 {
+    background-color: rgb(109, 109, 245);
+    text-decoration: dotted;
+    padding: 12px;
+}
+.block-normal {
+    background-color: rgb(112, 233, 82);
+    padding: 10px;
+}
+.block-relative {
+    position: relative;
+    background-color: aqua;
+    top: 20px;
+    left: 30px;
+    padding: 10px;
+
+}
+.container {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    border: 2px solid #333;
+    background-color: #f9f9;
+}
+.item-absolute {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background-color: coral;
+    padding: 8px;
+}
+.item {
+    background-color: rgba(255, 47, 162, 0.6);
+}
+.content {
+    height: 1300px;
+    padding: 20px;
+}
+.fixed-block {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #2ecc71;
+    color: white;
+    padding: 15px;
+    border-radius: 8px solid rgb(0, 114, 0) ;
+}
+.sticky-container {
+  height: 1500px; 
+  padding: 20px;
+}
+
+.sticky-header {
+  position: sticky;
+  top: 0px; 
+  background-color: #34495e;
+  color: white;
+  padding: 12px;
+  margin: 0px;
+}
+
+p {
+  margin-bottom: 300px; 
+  line-height: 1.6;
+}
